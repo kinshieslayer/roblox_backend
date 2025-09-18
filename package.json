@@ -1,0 +1,17 @@
+{
+  "name": "click-buy-reveal-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express/Serverless API for Roblox lookups",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "node-fetch": "^2.6.1"
+  }
+}
+
+
